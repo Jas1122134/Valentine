@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For Mehku ❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #ff758c, #ff7eb3);
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.18);
+      padding: 30px;
+      border-radius: 22px;
+      max-width: 520px;
+      text-align: center;
+      box-shadow: 0 25px 50px rgba(0,0,0,0.25);
+      animation: fadeIn 1.5s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      font-size: 2.2em;
+      margin-bottom: 15px;
+    }
+
+    p {
+      font-size: 1.05em;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+
+    .heart {
+      font-size: 42px;
+      animation: pulse 1.5s infinite;
+      margin-bottom: 10px;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.25); }
+      100% { transform: scale(1); }
+    }
+
+    .question {
+      font-size: 1.5em;
+      margin-top: 25px;
+      font-weight: bold;
+    }
+
+    .buttons {
+      margin-top: 20px;
+    }
+
+    button {
+      background: white;
+      color: #ff4f7a;
+      border: none;
+      padding: 12px 26px;
+      margin: 8px;
+      border-radius: 30px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .final {
+      animation: fadeIn 1.2s ease;
+    }
+  </style>
+</head>
+<body>
+
+<div class="card" id="card">
+  <div class="heart">❤️</div>
+
+  <h1>Hey Mehku</h1>
+
+  <p>
+    Kuch log bina try kiye hi special lagte hain  
+    Tum unmein se ho  
+    Tumhari baatein heavy din ko halka kar deti hain  
+    Aur tumhari hansi sab kuch thoda sa better bana deti hai
+  </p>
+
+  <p>
+    Tumhare saath baat karna easy lagta hai  
+    Silence awkward nahi hoti  
+    Aur time ka pata hi nahi chalta  
+    Tum naturally woh comfort ho jo rare hota hai
+  </p>
+
+  <p>
+    Mujhe perfection nahi chahiye  
+    Mujhe bas tumhari warmth chahiye  
+    Tumhari honesty  
+    Aur woh feeling jo tumhare saath apne aap aa jaati hai
+  </p>
+
+  <div class="question">
+    Will you be my Valentine
+  </div>
+
+  <div class="buttons">
+    <button onclick="sayYes()">Yes ❤️</button>
+    <button onclick="sayYes()">Obviously ❤️</button>
+  </div>
+</div>
+
+<div class="card hidden final" id="finalCard">
+  <div class="heart">💞</div>
+  <h1>Yayyy 💖</h1>
+  <p>
+    Toh ab officially  
+    Valentine mil gaya mujhe  
+    Thank you for choosing me  
+    I promise to keep things simple warm and real
+  </p>
+  <p>
+    Tumhari hansi meri favorite sound rahegi  
+    Tumhari comfort meri priority  
+    Aur tumhara smile reason enough
+  </p>
+  <p>
+    Ab bas ek hi rule hai  
+    Hum cheezein dheere aur sahi tareeke se karenge  
+    With respect laughter and lots of care
+  </p>
+</div>
+
+<script>
+  function sayYes() {
+    document.getElementById("card").classList.add("hidden");
+    document.getElementById("finalCard").classList.remove("hidden");
+  }
+</script>
+
+</body>
+</html>
